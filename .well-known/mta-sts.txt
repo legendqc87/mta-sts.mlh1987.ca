@@ -1,5 +1,5 @@
 version: STSv1
 mode: enforce
-mx: mail.anonaddy.me
-mx: mail2.anonaddy.me
+mx: aspmx1.migadu.com
+mx: aspmx2.migadu.com
 max_age: 2419200
